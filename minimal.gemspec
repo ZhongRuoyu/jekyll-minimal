@@ -12,6 +12,9 @@ Gem::Specification.new do |spec|
     "rubygems_mfa_required" => "true"
   }
 
+  # Liquid 4.0.4 requires bigdecimal without declaring it as a dependency.
+  # https://github.com/Shopify/liquid/pull/2163
+  spec.add_dependency "bigdecimal"
   spec.add_dependency "jekyll", "~> 4"
   spec.add_dependency "jekyll-seo-tag"
 
